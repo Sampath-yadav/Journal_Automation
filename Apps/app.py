@@ -9,7 +9,7 @@ from Apps.routes.pipeline_routes import router as pipeline_router
 from Apps.routes.translation_routes import router as translation_router
 
 
-# Initialize translation service
+# Initialize 
 Translator = TranslationService()
 
 # Initialize app & configuration
